@@ -43,7 +43,7 @@
     "express": "5.3.0",
     "helmet": "8.3.1",
     "http-status-codes": "2.3.0",
-    "mongoose": "9.13.6",
+    "mongoose": "9.13.7",
     "node-cron": "4.6.2",
     "pino": "10.4.0",
     "pino-http": "11.0.0",
